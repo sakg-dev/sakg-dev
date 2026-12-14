@@ -6,7 +6,7 @@
  - I follow ***NO AI** Policy for all of my projects!
 
 ### Currently working on:
-- [headless_train](https://github.com/sakg-dev/headless_train): Got tiles, need to render it smh
+- [headless_spidey_tracker](https://github.com/sakg-dev/headless_spidey_tracker): Rendering pin data and other style
 
 ### Learning:
 - About vector tiles and other geo thingies
